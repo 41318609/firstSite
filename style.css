@@ -1,0 +1,15 @@
+/* 第三題外部樣式表：另存新檔為 style.css */
+body {
+    background-color: #FFFACD; /* 1. 整頁背景設為粉黃色 (使用 LemonChiffon 色碼) */
+}
+h1 {
+    color: red;         /* 2. 詩的標題設為: 紅色 */
+    font-size: 36pt;    /* 2. 36點字 */
+    text-align: center; 
+}
+p {
+    color: brown;       /* 3. 詩的內容設為: 棕色 */
+    font-size: 24pt;    /* 3. 24點字 */
+    text-align: center;
+    line-height: 1.5;
+}
